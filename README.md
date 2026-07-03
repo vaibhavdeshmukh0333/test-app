@@ -1,15 +1,25 @@
 # Test App
 
-## Project Overview
-This is a sample application.
+## 📌 Project Overview
+This project is a simple application designed to demonstrate basic functionality and project structure. It includes core modules to handle application logic and can be extended for further development.
 
-## Setup Instructions
-1. Install dependencies
-2. Run the project
+The goal of this project is to provide a clean and structured starting point for building scalable applications.
 
-## Usage
-Run the application using start command.
+---
 
-## File Structure
-- index.js
-- package.json
+## ⚙️ Features
+- Simple and clean project structure
+- Modular code organization
+- Easy to extend and modify
+- Lightweight setup
+
+---
+
+## 🧰 Tech Stack
+- Programming Language: JavaScript / Node.js (or as per your project)
+- Runtime Environment: Node.js
+- Package Manager: npm
+
+---
+
+## 📁 File Structure
